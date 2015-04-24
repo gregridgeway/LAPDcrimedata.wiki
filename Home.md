@@ -1,14 +1,10 @@
 # Notes on data scanned from the LA public library
 ## 1988
-* Q1, RDs 177-195 reported arrests instead of crimes
 * 1700s, Original documents have column sums appear in two places. They are different in each and are both incorrect - Fixed in the file
-
-## 1996
-* Q1 - missing page 2 - RDs 180s and 190s
 
 ## 2000
 * Q2 - missing RDs greater than 479 in in division 4 (Hollenbeck)
-     (279, 483, 487, 488, 491, 497, 499)
+     (479, 483, 487, 488, 491, 497, 499)
 * Q3 - missing divisions 16, 17, 18, and 99 (foothill, devonshire, southeast, and outside)
 
 ## 2001
