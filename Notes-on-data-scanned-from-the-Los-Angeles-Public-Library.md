@@ -5,8 +5,9 @@
 ## 2000
 * Q2 - missing RDs greater than 479 in in division 4 (Hollenbeck)
      (479, 483, 487, 488, 491, 497, 499)
+     Found later and entered - Fixed in the file
 * Q3 - missing divisions 16, 17, 18, and 99 (foothill, devonshire, southeast, and outside)
-
+     Found later and entered - Fixed in the file
 ## 2001
 * Q3 - missing division 5 (Harbor)
 
